@@ -11,7 +11,7 @@ The following elements support autosizing:
 - Button
 - ButtonUrl
 
-It is possible to specify one size explicitly, but leave the other size as auto-measured (by not defining it, or by setting it to `respec.const.wrap_content`).
+It is possible to specify one size - say width - explicitly, but leave the other size - say height - as auto-measured (by not defining it, or by setting it to `respec.const.wrap_content`).
 
 They base their size upon the text inside them - and while they try to account for form defined styles of font and font-size, it's not possible at the moment to account for user setting's font - so if the user goes to their setting and increases default font size, the elements won't adjust their width/height.
 
