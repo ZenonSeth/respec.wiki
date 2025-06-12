@@ -3,7 +3,7 @@
 Forms have a concept of `state` - a lua table that persists from the `show(..)` function, until the form is closed.
 
 While you can put any data you want in the state, there's two fields you shouldn't modify:
-- `state.info` - which contains at the very least `playerName`, and can contain more (see below)
+- `state.info` - which contains at the very least `playerName`, and can contain more (see [this page](https://github.com/ZenonSeth/respec/wiki/08-Forms-for-Nodes-and-Inventory-Utils))
 - `state.rintern` - which may be used for storing internal data used by some elements to make life easier
 
 The initial table can be given to a form's `show()` function, and the `state` is passed when creating the form, as well as to any event-handler functions in each element (e.g. button click listeners) where the `state` can be modified to change what is displayed on the form.
