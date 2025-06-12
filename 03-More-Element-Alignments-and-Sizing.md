@@ -49,7 +49,7 @@ For vertically aligned elements, use `biasVer` instead.
 
 Of course you can still position other elements relative to these element's start/end values. 
 
-But if you want to center multiple elements as a group, you need to create a Chain.
+But if you want to center multiple elements as a group, you need to create a [Chain](https://github.com/ZenonSeth/respec/wiki/04-Chains).
 
 ## Size of 0
 
