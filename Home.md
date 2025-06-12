@@ -8,9 +8,11 @@ For a fully detailed reference of functions, see the [Respec API](https://github
 
 ## Element Arrangement
 
-In Respec, the order in which you specify Elements does not matter.
+In Respec, the order in which you specify Elements does not matter for arrangement purposes.
 
 Elements are arranged on screen relative to one another, and/or relative to layout bounds. This does not depend on which element is specified first in the list of elements.
+
+The element order only matters for elements like `StyleType` which generally apply their styling only to elements that appear after their definition.
 
 ## Getting Started
 
