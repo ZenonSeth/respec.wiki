@@ -14,5 +14,5 @@ Elements are arranged on screen relative to one another, and/or relative to layo
 
 ## Getting Started
 
-See the [Creating a Form](https://github.com/ZenonSeth/respec/wiki/creating-a-form) tab page on the right.
+See the [Creating a Form](https://github.com/ZenonSeth/respec/wiki/01.-Creating-a-Form) tab page on the right.
 
