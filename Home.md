@@ -16,5 +16,5 @@ The element order only matters for elements like `StyleType` which generally app
 
 ## Getting Started
 
-See the [Creating a Form](https://github.com/ZenonSeth/respec/wiki/01.-Creating-a-Form) tab page on the right.
+See the [Creating a Form](https://github.com/ZenonSeth/respec/wiki/01-Creating-a-Form) tab page on the right.
 
