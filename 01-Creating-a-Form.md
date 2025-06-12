@@ -36,5 +36,19 @@ Auto-sizing text isn't always ideal and has limitations and shortcomings, covere
 
 In addition, most elements don't support any sort of auto-sizing, so usually a size is required.
 
+## Form padding
+The image above shows that the auto-sized form closely hugs the elements within it. We can add form padding to make more space:
+```lua
+forms.FormCreation = respec.Form({ver = 5, paddings = 0.5 },
+{
+  elem.Label { text = "Hello Luanti World!" }
+})
+```
+Result:
+
+![image](https://github.com/user-attachments/assets/3957647e-e43d-41b1-9a94-4e1dc1c32c78)
+
+Paddings can be specified as a single value for all sides, or a table for horizontal/vertical, or per-side. See form API documentation for all the possible values.
+
 ## Formspec configuration
 - [API reference to full properties of formspec's configFunc](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#configfunction)
