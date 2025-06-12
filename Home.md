@@ -1,6 +1,7 @@
 # Respec
+![image](https://github.com/user-attachments/assets/6e5496b1-1a0e-4d1d-b207-4b579ed05471)
 
-Respec is a [Luanti](https://www.luanti.org) library for easy creating of Formspecs.
+Respec is a [Luanti](https://www.luanti.org) mod for easily creating of Formspecs. Respec supports all features of Formspecs past version 2.
 
 Respec uses relative positioning to specify the layout of elements, which is what this Wiki describes with examples and visuals.
 
