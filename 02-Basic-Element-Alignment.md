@@ -39,6 +39,61 @@ We get:
 
 
 ## Ordering elements
+Elements can also be positioned relative to each other. In order to do that, the element to which you need to align needs to have an `id` set, which must be unique.
+
+Elements can be ordered by specifying these values in their specification:
+- `below = "other_id"` - aligns the top of this element to the bottom of "other_id"
+- `above = "other_id"` - aligns the bottom of this element to the top of "other_id"
+- `after = "other_id"` - aligns the start (left side) of this element to the end (right side) of "other_id"
+- `before = "other_id"` - aligns the end of this element to the start of "other_id"
+
+For example:
+```lua
+  elem.Button { id = "btn_topstart", -- this is important - id is used below to align. IDs also have other uses
+    text = "This button is aligned\ntoTop, toStart"
+  },
+  elem.Button { id = "btn_below",
+    text = "This button is aligned\nbelow the top-start button",
+    below = "btn_topstart"
+  },
+  elem.Button { id = "btn_after",
+    text = "This button is aligned\nafter the top-start button",
+    after = "btn_topstart"
+  },
+```
+Results in:
+
+![image](https://github.com/user-attachments/assets/32dd92a1-7f83-4ced-8110-abcef9adf38a)
 
 
-## Aligning to elements
+Note that horizontal and vertical alignments are _separate_. If for example, in the above we change the 3rd button to be `after` the 2nd button, like so:
+```lua
+  elem.Button { id = "btn_after",
+    text = "This button is aligned\nafter the below button",
+    after = "btn_below" -- changed!
+  },
+```
+We get:
+
+![image](https://github.com/user-attachments/assets/11922b6f-29ad-475d-870f-036dd9999057)
+
+Note that the 3rd button's start is now aligned horizontally with the end of the 2nd button, but vertically the 3rd button still assumes alignment to top.
+
+## Aligning elements
+What if we wanted to align the 3rd button form above vertically with the 2nd (the "below") button too? That's where alignments come in.
+
+- `alignTop = "other_id"`: Aligns the top of this element with the top of "other_id"
+- `alignBottom = "other_id"`: Aligns the bottom of this element with the bottom of "other_id"
+- `alignStart = "other_id"`: Aligns the start (left) of this element with the start of "other_id"
+- `alignEnd = "other_id"`: Aligns the end (right) of this element with the end of "other_id"
+
+So if we also add `alignTop` to the third button like so:
+```lua
+  elem.Button { id = "btn_after",
+    text = "This button is aligned\nafter the below button",
+    after = "btn_below", alignTop = "btn_below",
+  },
+```
+We now get:
+
+![image](https://github.com/user-attachments/assets/ef74e78e-f790-4619-9653-27aa7b7735ab)
