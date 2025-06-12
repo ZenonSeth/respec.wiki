@@ -21,9 +21,23 @@ Interactive elements are elements that the user can do something with and which 
 
 There's two types of interactive elements in Respec:
 - Ones that have `onClick` functions:<br>
-  These must follow the format of `onClick = function(state, fields)`
+  These must follow the format of `onClick = function(state, fields)`<br>
+  The following elements require a `onClick` function:
+  - [Button](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#button)
+  - [ImageButton](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#imagebutton)
+  - [ItemButton](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#itembutton)
+  - [ButtonUrl](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#buttonurl)
+  - [Checkbox](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#checkbox)
 - Ones that have `listener` functions<br>
-  These must follow the format of `listener= function(state, value, fields)`
+  These must follow the format of `listener = function(state, value, fields)`<br>
+  The following elements require a `listener` function:
+  - [Dropdown](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#dropdown)
+  - [Field and PasswordField](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#field-and-passwordfield)
+  - [TextList](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#textlist)
+  - [Scrollbar](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#scrollbar)
+  - [ScrollContainer](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#scrollcontainer), as `scrollbarListener` when using its built-in scrollbar
+  - [Image](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#image), when using an animation
+  - [Hypertext](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#hypertext)
 
 In both cases, the field (either `onClick` or `listener`) must be defined as part of the Element's definition.
 
