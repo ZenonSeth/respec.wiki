@@ -36,9 +36,12 @@ Results in:
 
 ## Chain types:
 There are 3 different chain types:
-- Packed: the default, if no chain type is specified - seen above
-- Spread: a chain type where elements are spread apart equal distance from each other and their start/end
-- Spread Inside: a chain type where the first and last element are stuck to the side, but others are spread apart equally between them
+- Packed: the default, if no chain type is specified - seen above<br>
+  This is the default if not set, but can be set by adding `chainTypeHor = respec.const.chain_packed` on the 1st element of the chain
+- Spread: a chain type where elements are spread apart equal distance from each other and their start/end<br>
+  Can be set by adding `chainTypeHor = respec.const.chain_spread` on the 1st element of the chain
+- Spread Inside: a chain type where the first and last element are stuck to the side, but others are spread apart equally between them<br>
+  Can be set by adding `chainTypeHor = respec.const.chain_spread_inside` on the 1st element of the chain
 
 Chain types are specified by adding either `chainTypeHor` or `chainTypeVer` to the **first** element in the chain. There's no need to specify the chain type in the other elements in the chain, and adding it there makes no difference.
 
@@ -91,7 +94,7 @@ For example, setting `w = 0` on D3 in the example above, we now get:
 
 Further, let's say we want D3 to take up twice the space that D2 has taken. We can do that by adding `weightHor= 2` (use `weightVer` if vertical chain). 
 
-By default, if not specified, each element in the chain is assumed to have a weight of 1, so by setting `weight = 2` on D3, we make it take up twice as much space. We now get:
+By default, if not specified, each element in the chain is assumed to have a weight of 1, so by setting `weightHor = 2` on D3, we make it take up twice as much space. We now get:
 
 ![image](https://github.com/user-attachments/assets/eb336c5c-998a-49e1-bbe8-31ce983e15bb)
 
