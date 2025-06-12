@@ -11,7 +11,7 @@ respec.inv.player(listName)
 
 respec.inv.node(pos, listName)
 
-respec.inv.node(listName) -- this is tied in to the 
+respec.inv.node(listName) -- this is tied in to the show_on_node_rightclick() function below
 
 respec.inv.detached(invName, listName)
 ```
