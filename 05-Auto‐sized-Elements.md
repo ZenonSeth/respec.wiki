@@ -27,7 +27,7 @@ By default, if none are specified, all paddings are set to 0.1 on each side.
 This defines the spacing around the inside of the button (as opposed to element margins, which every element has, which define the space outside the element).
 
 For example, here is a simple Form wrapped around 3 different buttons:<br>
-- Button A has no padding
+- Button A has no paddings set (which defaults to 0.1 on each side)
 - Button B has `paddings = 0.5`
 - Button C has `paddingsHor = 0.5, paddingsVer = 0.2`:
 
