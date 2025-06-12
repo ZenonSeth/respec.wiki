@@ -98,7 +98,7 @@ By default, if not specified, each element in the chain is assumed to have a wei
 
 ![image](https://github.com/user-attachments/assets/eb336c5c-998a-49e1-bbe8-31ce983e15bb)
 
-You can also make every element in a chain have a size of 0 (in the above case, `w = 0`) - and they will spread out equally, again using weights:
+You can also make every element in a chain have a size of 0 (in the above case, `w = 0`) - and they will spread out equally:
 
 Without weights:
 
