@@ -97,3 +97,32 @@ So if we also add `alignTop` to the third button like so:
 We now get:
 
 ![image](https://github.com/user-attachments/assets/ef74e78e-f790-4619-9653-27aa7b7735ab)
+
+## Element Margins
+Lastly, each element can also have margins around itself. Note that the above elements are practically touching each other (their bounds actually are, but buttons are drawn slightly inwards, so visually it doesn't look like it.
+We can add margins to each element using one or more of the following properties:
+```lua
+  margins = 4, -- sets all margins to 4
+  marginsHor = 5, -- sets both start and end margins to 5
+  marginsVer = 3, -- sets both top and bottom margins to 3
+  marginStart = 1, -- sets start margin to 1
+  marginEnd = 1, -- sets the end margin to 1
+  marginTop = 1, -- sets the top margin to 1
+  marginBottom = 1, -- sets the bottom margin to 1
+```
+In addition to that, instead of specifying margins per-element, we can also specify `defaultElementMargins` in the form's config to apply to all elements within the form:
+```lua
+  defaultElementMargins = 3, -- sets all four default margins to 3
+  defaultElementMargins = { hor = 4, ver = 2 } -- sets before/after margins to 4 and above/below ,margins to 2
+  defaultElementMargins = { before = 3, after = 3, above = 3, below = 4 } -- sets the default margins to given values
+```
+
+For example, taking the same code as before, but adding this to the Form's config:
+```lua
+  defaultElementMargins = { hor = 0.2, ver = 0.1 }
+```
+We get:
+
+![image](https://github.com/user-attachments/assets/2f0c865e-7539-4390-a02d-6a21c7e906f9)
+
+Note that if any element has specific margins set, they will be used instead of the `defaultElementMargins`
