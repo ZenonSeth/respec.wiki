@@ -1,5 +1,5 @@
 ## What are chains?
-Chains are a way of grouping elements together and positioning them, along horizontal or vertical direction together.
+Chains are a way of grouping elements together and positioning them together along a horizontal or vertical direction.
 
 As with all alignments, an element can be in a horizontal chain with some elements, but aligned vertically with other elements.
 
