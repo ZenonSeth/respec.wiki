@@ -1,7 +1,7 @@
 ## Element Size
 All physical elements have a width and height, both of which can be set to an exact value, or be set to 0 in which case the size is determined by alignment.
 
-Note: some elements also support auto-sizing, by calculating the size of the text in them -  but that's the same as setting a fixed width, only it's auto-calculated. This is covered elsewhere
+Note: some elements also support auto-sizing, by calculating the size of the text in them -  but that's the same as setting a fixed width, only it's auto-calculated. This is covered [elsewhere](https://github.com/ZenonSeth/respec/wiki/05-Auto%E2%80%90sized-Elements).
 
 ## Multiple alignment
 
