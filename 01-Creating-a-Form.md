@@ -51,4 +51,4 @@ Result:
 Paddings can be specified as a single value for all sides, or a table for horizontal/vertical, or per-side. See form API documentation for all the possible values.
 
 ## Formspec configuration
-- [API reference to full properties of formspec's configFunc](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#configfunction)
+- [API reference to full properties of formspec's configFunc](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#configfunc)
