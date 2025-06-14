@@ -68,7 +68,7 @@ For example:
   elem.Button { id = "ch4_b1",
     text = "D1", w = 2,
     toStart = true, before = "ch4_b2",
-    chainTypeHor = respec.const.chain_spread_inside
+    chainTypeHor = respec.const.chain_spread_inside -- this can be removed, as it won't matter when an element has w = 0
   },
   elem.Button { id = "ch4_b2",
     text = "D2", w = 0, -- note that this button has w = 0
