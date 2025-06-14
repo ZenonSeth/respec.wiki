@@ -5,7 +5,7 @@ Note: some elements also support auto-sizing, by calculating the size of the tex
 
 ## Multiple alignment
 
-If we have a button with a fixed with and set both its start and end alignment, the button gets centered between its start and end point:
+If we have a button with a fixed width and set both its start and end alignment, the button gets centered between its start and end point:
 ```lua
 local elem = respec.elements
 respec.Form({ ver = 5, w = 8, h = 4, paddings = 0.1,},
