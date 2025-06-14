@@ -42,7 +42,7 @@ There's two types of interactive elements in Respec:
 In both cases, the field (either `onClick` or `listener`) must be defined as part of the Element's definition.
 
 In both cases, the parameters are:
-- `state` is the form's state - which can be modified
+- `state` is the form's state - which can be modified - this is the same object that gets sent to a form's config and elements function
 - `value` is only for the `listener` format, and usually contains the value of the event, which may be exploded - see the [API doc for each element](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#list-of-physical-elements).
 - `fields` is the rest of the `fields`, in the same format as sent by Luanti's `register_on_player_receive_fields` API
 
