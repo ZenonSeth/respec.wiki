@@ -1,3 +1,5 @@
+## Table
+
 Respec's [Table](https://github.com/ZenonSeth/respec/blob/main/doc/api.md#table) element corresponds to the `table` formspec element, and incorporates the`tablecolumns` and `tableoptions` into its definition. The API doc linked contains the full specification - many of the values correspond directly to the `tableoptiosn` or `tablecolumns` definitions from Luanti's formspec documentation.
 
 Here is an example to help:
