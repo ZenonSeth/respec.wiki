@@ -73,9 +73,15 @@ respec.Form({ ver = 5, paddings = 0.5 },
   elem.StyleType {
     target = "button",
     bgimg = "btn.png",
-    bgimg_hovered = "btnhov.png",
-    bgimg_pressed = "btnprs.png",
     bgimg_middle = "6",
+  },
+  elem.StyleType {
+    target = "button:hovered",
+    bgimg = "btnhov.png",
+  },
+  elem.StyleType {
+    target = "button:pressed",
+    bgimg = "btnprs.png",
   },
   elem.Button { id = "btn1",
     text = "Button 1",
