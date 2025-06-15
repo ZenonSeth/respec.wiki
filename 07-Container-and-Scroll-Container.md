@@ -11,8 +11,6 @@ Elements provided to their `elements = {...}` list can be aligned relative to ea
 respec.Form(
   { ver = 6 },
   {
-    respec_book.style_buttons, -- this is just a StyleType element defined for ease of use
-    -- respec_book.back_to_main_button, -- again just a common button with id `btnback`
     elem.Label { id = "ltitle",
       text = "Some other\ncontent here"
     },
